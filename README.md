@@ -1,70 +1,60 @@
-# Getting Started with Create React App
+# 🗜️ UltraPixel - AI Image Compressor
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+UltraPixel is a 100% client-side, browser-based AI Image Compressor built with React and Web Workers. 
 
-## Available Scripts
+Ever needed to compress an image but didn't want to upload your private data to a remote server? UltraPixel uses a lightweight on-device AI model to intelligently process and compress your images directly in your browser. 
 
-In the project directory, you can run:
+*(Note: While originally an experiment with image upscaling, the model's unique capability to effectively reduce file size and quality made it a perfect fit for a client-side compressor!)*
 
-### `npm start`
+## ✨ Features
 
-Runs the app in the development mode.\
+- **🔒 100% Client-Side & Private:** Your images never leave your device. All processing is done locally in your browser.
+- **⚡ Non-Blocking UI:** Heavy AI computations are offloaded to **Web Workers**, ensuring the user interface remains smooth and responsive even during processing.
+- **🎨 Modern Glassmorphic UI:** A beautifully designed, drag-and-drop enabled interface that is easy to use.
+- **📦 No Backend Required:** Can be deployed statically anywhere (Vercel, Netlify, GitHub Pages, etc.).
+
+## 🚀 Technologies Used
+
+- **React.js:** Core frontend framework.
+- **Web Workers:** For background processing to prevent UI freezing.
+- **Transformers.js:** To run the AI model directly in the browser via ONNX runtime.
+- **HTML5 Canvas:** For image data extraction and reconstruction.
+
+## 🛠️ Getting Started
+
+### Prerequisites
+Make sure you have Node.js and npm installed on your machine.
+
+### Installation
+
+1. Clone the repository or download the source code.
+2. Open your terminal and navigate to the project directory:
+   ```bash
+   cd image-upscaler
+   ```
+3. Install the dependencies:
+   ```bash
+   npm install
+   ```
+
+### Running the App
+
+Start the development server:
+```bash
+npm start
+```
 Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+*Note: On the very first run, it might take a moment to download the AI model into your browser cache.*
 
-### `npm test`
+## 💡 How It Works
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+1. **Upload:** You drop an image into the UI.
+2. **Preprocessing:** The app reads the image and resizes it to an optimal dimension to prevent browser Out-Of-Memory (OOM) errors.
+3. **Background Processing:** The raw RGBA pixel data is sent to a Web Worker.
+4. **AI Compression:** The Transformer model processes the pixels, compressing the image.
+5. **Reconstruction:** The Web Worker sends the compressed pixel data back to the main thread, where it is painted onto an HTML Canvas and made available for download!
 
-### `npm run build`
+## 📜 License
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This project is open-source and available under the MIT License.
