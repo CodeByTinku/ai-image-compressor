@@ -14,7 +14,7 @@ Ever needed to compress an image but didn't want to upload your private data to 
 - **📦 No Backend Required:** Can be deployed statically anywhere (Vercel, Netlify, GitHub Pages, etc.).
 
 ## 
-🚀 Demo You can try **ai-image-compressor** live here: [![Deploy with Vercel](https://vercel.com/button)](https://lofi-focus-player.vercel.app/)
+🚀 Demo You can try **ai-image-compressor** live here: [![Deploy with Vercel](https://vercel.com/button)](https://ai-image-compressor-rosy.vercel.app/)
 
 ## 🚀 Technologies Used
 
