@@ -13,6 +13,9 @@ Ever needed to compress an image but didn't want to upload your private data to 
 - **🎨 Modern Glassmorphic UI:** A beautifully designed, drag-and-drop enabled interface that is easy to use.
 - **📦 No Backend Required:** Can be deployed statically anywhere (Vercel, Netlify, GitHub Pages, etc.).
 
+## 
+🚀 Demo You can try **ai-image-compressor** live here: [![Deploy with Vercel](https://vercel.com/button)](https://lofi-focus-player.vercel.app/)
+
 ## 🚀 Technologies Used
 
 - **React.js:** Core frontend framework.
