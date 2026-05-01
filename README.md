@@ -23,6 +23,8 @@ Ever needed to compress an image but didn't want to upload your private data to 
 - **Transformers.js:** To run the AI model directly in the browser via ONNX runtime.
 - **HTML5 Canvas:** For image data extraction and reconstruction.
 
+--- 
+
 ## 🛠️ Getting Started
 
 ### Prerequisites
